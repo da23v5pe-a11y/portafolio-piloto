@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mi primer portafolio web: proyectos, aprendizajes y formas de contacto.">
+  <title>Mi portafolio | Inicio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20233a;
+      --muted: #656b80;
+      --paper: #f7f5f0;
+      --accent: #7357d9;
+      --card: #fff;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 system-ui, sans-serif;
+    }
+    a { color: var(--accent); }
+    .wrap { width: min(100% - 2rem, 960px); margin-inline: auto; }
+    header { padding: 1.25rem 0; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    nav a { color: var(--ink); text-decoration: none; font-weight: 650; }
+    nav a:hover, nav a:focus-visible { color: var(--accent); }
+    main { padding: 3rem 0 5rem; }
+    .intro { max-width: 700px; padding: 2rem 0 3rem; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { max-width: 650px; margin: .4rem 0 1rem; font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1.05; }
+    h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
+    .lead { max-width: 620px; color: var(--muted); font-size: 1.2rem; }
+    .button { display: inline-block; margin-top: 1rem; padding: .8rem 1.1rem; border-radius: .65rem; background: var(--accent); color: white; font-weight: 700; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem; }
+    .card { padding: 1.25rem; border: 1px solid #e6e2da; border-radius: 1rem; background: var(--card); }
+    .card h3 { margin-top: 0; }
+    section { padding: 1.5rem 0; }
+    footer { padding: 1.5rem 0; border-top: 1px solid #e6e2da; color: var(--muted); }
+    :focus-visible { outline: 3px solid #b2a2ff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="inicio">
+    <section class="intro" aria-labelledby="titulo-principal">
+      <p class="eyebrow">Mi espacio creativo</p>
+      <h1 id="titulo-principal">Hola, soy [Tu nombre].</h1>
+      <p class="lead">Estoy aprendiendo a crear para la web. Aquí compartiré mis proyectos, mis ideas y todo lo que voy descubriendo.</p>
+      <a class="button" href="#proyectos">Conoce mis proyectos</a>
+    </section>
+
+    <section id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+      <h2 id="titulo-sobre-mi">Un poco sobre mí</h2>
+      <p>Estoy empezando mi camino en el desarrollo web y este es mi primer portafolio. Me interesa [escribe aquí lo que te gusta o quieres aprender].</p>
+    </section>
+
+    <section id="proyectos" aria-labelledby="titulo-proyectos">
+      <h2 id="titulo-proyectos">Mis proyectos</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Mi primer proyecto</h3>
+          <p>Una pequeña descripción de lo que hice y lo que aprendí.</p>
+          <a href="#contacto">Próximamente</a>
+        </article>
+        <article class="card">
+          <h3>Algo que estoy aprendiendo</h3>
+          <p>Aquí puedes presentar otro proyecto cuando estés listo.</p>
+          <a href="#contacto">Próximamente</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Hablemos</h2>
+      <p>Puedes encontrarme en <a href="https://github.com/da23v5pe-a11y">GitHub</a>. Actualizaré esta página a medida que aprenda.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Hecho por [Tu nombre] · Mi primer proyecto HTML</p>
+  </footer>
+</body>
+</html>
